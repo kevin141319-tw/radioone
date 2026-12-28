@@ -348,12 +348,6 @@ if($('#finder')){
   const EVTS=[
     {k:'expo',cat:'藝文展覽',t:'閱盡千帆｜陳之麟作品展',img:'ev-chen-zhilin.jpg',price:'免費參觀',place:'臺中放送局',
      sessions:(()=>{const out=[];for(let d=parse('2026-12-03');d<=parse('2027-01-31');d=addD(d,1)){if(d.getDay()!==1)out.push([iso(d),'11:00–17:00',iso(d)==='2026-12-03'?'14:00–16:00 開幕茶會暨座談':''])}return out})(),range:true,span:'2026.12.03 – 2027.01.31'},
-    {k:'concert',cat:'音樂會',t:'耶誕夜⟣返樸歸真音樂會（單場）｜古皓、洪筠惠、楊豐彥',img:'ev-xmas-single.jpg',price:'現場購票 NT$880（含一杯飲品）',place:'臺中放送局',
-     sessions:[['2026-12-25','19:00–21:00','中場休息 20 分鐘']]},
-    {k:'concert',cat:'音樂會',t:'超級耶誕放送計畫｜黑膠・晚餐・返樸歸真音樂會',img:'ev-xmas-plan.jpg',price:'一日三場體驗套票 NT$1,200',place:'臺中放送局',
-     sessions:[['2026-12-25','15:00–21:00','15:00 黑膠放送＋下午茶・17:00 晚餐放送・19:00 返樸歸真音樂會']]},
-    {k:'film',cat:'放送電影院',t:'讓建築歌唱～徐亞英的交響人生｜台中首映＋映後座談',img:'ev-film-xu.jpg',price:'免費入場（需報名）',place:'臺中放送局一樓演藝廳',
-     sessions:[['2026-12-26','14:00–17:00','14:00 放映・15:45 映後座談（導演楊守義、副導演林佑學）']]},
   ];
   const from=$('#fFrom'),to=$('#fTo'),res=$('#fResults'),sum=$('#fSummary');
   function run(){
